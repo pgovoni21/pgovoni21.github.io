@@ -11,7 +11,7 @@ paperurl: 'https://arxiv.org/abs/2607.07460'
 ---
 
 PhD Thesis - Part Two <br>
-Characterizing a spectrum between individual-spatial and social learned navigation strategies.
+Characterizing a continuum between spatial (individual) and social information + learned navigation strategies.
 
 <img src="../images/socnav_flow.png" width="750"/>
 
@@ -26,7 +26,7 @@ Characterizing a spectrum between individual-spatial and social learned navigati
 
 <b>Abstract:</b>
 
-Navigation for social organisms rarely is a fully independent activity. Group structure and dynamics, as well as embodied interactions, critically influence useful behavior. Individual neural network controlled agents are trained to navigate in different social contexts, where social dependence and behavioral strategy learned is determined by relative task performance and spatial effect. Increasing high quality social information drives phase transitions from individual to following navigational strategy, and to collision avoidance in response to a crowded foraging patch. Predictable, nonstationary environmental dynamics drive behavioral hybridization between individual and social navigation, far and near the patch. Our findings challenge the approach of only inspecting individual behavior for social organisms and highlight the importance of taking a bottom-up approach in understanding how organisms behave.
+Navigation for social organisms is rarely a fully independent activity. How individuals weigh spatial against social information, and how the social environment shapes which navigational strategy is learned, remains poorly understood. We trained artificial agents to navigate, from vision to movement, in embodied social contexts varying group density and composition. Two environmental perturbations define a robust continuum between individual navigator and follower strategies. Most agents learn to hybridize spatial and social information, where predictable social dynamics drive a spatially-explicit behavioral transition. Crowding at the goal suppressed following, whereas spatial proximity and visual perceptibility increased it. Our findings highlight the value in taking a bottom-up, learning-based approach in modeling the range of possible biological behavior. 
 
 # Individual (Only Spatial Info)
 
